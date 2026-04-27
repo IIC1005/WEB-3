@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Perfil</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+    <div id="form-container">
+        <section>
+            <h1>Formulario para crear perfil</h1>
+            <div class="form-multiple">
+                <div class="form-group">
+                    <label class="label-encima">Nombre:</label>
+                    <input type="text" id="input-nombre">
+                </div>
+
+                <div class="form-group form-group-color">
+                    <label class="label-encima">Color:</label>
+                    <input type="color" id="input-color" value="#255b8b">
+                </div>
+            </div>
+
+            <div class="form-multiple">
+                <div class="form-group">
+                    <label class="label-encima">Descripción:</label>
+                    <textarea id="input-descripcion"></textarea>
+                </div>
+            </div>
+
+            <div class="form-multiple">
+                <div class="form-group">
+                    <label class="label-encima">Link foto:</label>
+                    <input type="text" id="input-link-foto">
+                </div>
+            </div>
+
+            <div class="form-multiple">
+                <div class="form-group">
+                    <label class="label-encima">API Key:</label>
+                    <input type="text" id="input-api-key">
+                </div>
+            </div>
+
+            <div id="button-container">
+                <button id="boton-mandar-perfil">Mandar perfil a la API</button>
+                <button id="boton-recuperar-perfil">Recuperar perfil de la API</button>
+            </div>
+
+            <div class="form-multiple">
+                <div class="form-group">
+                    <label class="label-encima">Nueva publicación:</label>
+                    <textarea id="input-nueva-publicacion"></textarea>
+                </div>
+            </div>
+
+            <button id="boton-enviar-publicacion">Enviar nueva publicación</button>
+        </section>
+    </div>
+
+    <div class="layout-dos-columnas"> 
+        <div class="barra-lateral">
+            <div class="tarjeta-perfil">
+                <div class="foto-contenedor">
+                    <img src="fotos/pato.jpg" alt="Foto de Pato" class="imagen-perfil">
+                </div>
+                
+                <h1 id="nombre-completo">Pato Explorador</h1>
+                
+                <div class="fila-estadisticas">
+                    <div class="estadistica"><strong>120</strong> Amigos</div>
+                    <div class="estadistica"><strong>15</strong> Posts</div>
+                </div>
+
+                <p id="descripcion-perfil">
+                    Explorador apasionado, amante de la naturaleza y las aventuras al aire libre. Siempre buscando nuevos horizontes.
+                </p>
+            </div>
+
+            <div class="tarjeta-amigos">
+                <h2 class="titulo-seccion">Amigos</h2>
+                <ul id="lista-amigos">
+                    <li>Vicho</li>
+                    <li>Damian</li>
+                    <li>Vivi</li>
+                    <li>Jorge</li>
+                    <li>Benja</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contenido-principal">
+            <div id="portada"></div>
+            
+            <div class="seccion-publicaciones">
+                <div class="contenedor-titulo">
+                    <img src="fotos/experiencia.png" class="icono-titulo" alt="Posts" onerror="this.style.display='none'">
+                    <h2 class="titulo-seccion">Publicaciones Recientes</h2>
+                </div>
+                
+                <div id="contenedor-publicaciones">
+                    <p>El otro día hice HCI-H con amigos, tuvimos que hacer un infomercial promocionando un producto, y salió muy entretenido.</p>
+                    <p>Nos enseñaron un juego nuevo para poder hacer el honors. Los últimos niveles estaban bastante difíciles.</p>
+                    <p>Jorge debería regalar coins a los estudiantes del exploratorio.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="main.js"></script>
+</html>
