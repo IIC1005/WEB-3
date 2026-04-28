@@ -70,7 +70,7 @@ body {
   text-align: center;
 }
 
-.foto-contenedor {
+.imagen-contenedor {
   position: relative;
   width: 120px;
   height: 120px;
@@ -88,6 +88,7 @@ body {
 .nombre-completo {
   font-size: 22px;
   font-weight: 700;
+  word-break: break-word;
 }
 
 /* Fila de Estadísticas */
@@ -117,6 +118,7 @@ body {
 .descripcion-perfil {
   font-size: 14px;
   color: var(--text-muted);
+  word-break: break-word;
 }
 
 /* Amigos */
@@ -149,6 +151,7 @@ body {
   font-weight: 500;
   color: var(--text-main);
   transition: background-color 0.15s;
+  word-break: break-word;
 }
 
 /* Punto de color antes del nombre */
@@ -204,6 +207,7 @@ body {
   border-radius: 8px;
   font-size: 15px;
   border: 1px solid var(--border-color);
+  word-break: break-word;
 }
 
 /* ── Formulario ── */
